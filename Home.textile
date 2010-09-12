@@ -2,6 +2,6 @@ This is a development mirror of Ohcount, the Ohloh source code line counter.
 
 This version of Ohcount often has experimental or untested code.
 
-The official, production-ready Ohcount is at http://labs.ohloh.net/ohcount. That's where you'll also find bug tickets, build instructions, and more.
+The official, production-ready Ohcount is at :http://labs.ohloh.net/ohcount. That's where you'll also find bug tickets, build instructions, and more.
 
 For real-time help, join us in IRC at irc.freenode.net in #ohloh.
