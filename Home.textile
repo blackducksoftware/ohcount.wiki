@@ -1,7 +1,5 @@
-This is a development mirror of Ohcount, the Ohloh source code line counter.
+This is an ancient, obsolete development mirror of Ohcount, the Ohloh source code line counter.
 
-This version of Ohcount often has <b>experimental</b> and <b>untested</b> code.
+Really, don't fork this. We've moved on to a native C implementation, and don't want any more patches for this version.
 
-The official, production-ready Ohcount is at "http://labs.ohloh.net/ohcount":http://labs.ohloh.net/ohcount. That's where you'll also find bug tickets, build instructions, and more.
-
-For real-time help, join us in IRC at irc.freenode.net in #ohloh.
+The official Ohcount is at "http://sourceforge.net/projects/ohcount/":http://sourceforge.net/projects/ohcount/. That's where you'll also find bug tickets, build instructions, and more.
