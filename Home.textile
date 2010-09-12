@@ -1,7 +1,3 @@
-This is an ancient, obsolete development mirror of Ohcount, the Ohloh source code line counter.
-
-Really, don't fork this. We've moved on to a native C implementation, and don't want any more patches for this version.
+This is my personal development branch of Ohcount.
 
 The official Ohcount is at "http://sourceforge.net/projects/ohcount/":http://sourceforge.net/projects/ohcount/. That's where you'll also find bug tickets, build instructions, and more.
-
-Andy Verprauskus maintains a GitHub clone of the current version of Ohcount "here":http://github.com/andyverprauskus/ohcount/tree/master.
