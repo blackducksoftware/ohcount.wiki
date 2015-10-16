@@ -1,3 +1,1 @@
-This is my personal development branch of Ohcount.
-
-The official Ohcount is at "http://sourceforge.net/projects/ohcount/":http://sourceforge.net/projects/ohcount/. That's where you'll also find bug tickets, build instructions, and more.
+This is the official home of the Black Duck Software Open Hub ohcount application.
